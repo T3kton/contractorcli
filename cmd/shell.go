@@ -46,7 +46,8 @@ var shellCmd = &cobra.Command{
 		}
 
 		shell := &cobraprompt.CobraPrompt{
-			RootCmd: rootCmd,
+			RootCmd:      rootCmd,
+			InArgsParser: splitArgs,
 			GoPromptOptions: []prompt.Option{
 				prompt.OptionTitle("contractor"),
 				prompt.OptionPrefix("contractor> "),
