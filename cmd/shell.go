@@ -124,7 +124,7 @@ var shellCmd = &cobra.Command{
 						history = append(history, line)
 					}
 				}
-				return strings.Fields(in)
+				return splitArgs(in)
 			},
 			// default behavior is print and exit, make sure history is saved first
 			OnErrorFunc: func(err error) {
